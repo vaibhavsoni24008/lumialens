@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07131d">
+  <meta name="description" content="LuminaLens — discover beautiful images from around the world.">
+  <title>LuminaLens — Discover Visuals</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="LuminaLens home">
+      <span class="brand-mark">L</span>
+      <span>Lumina<span class="brand-light">Lens</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#discover">Discover</a>
+      <a href="#about">About</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme" title="Toggle theme">
+      <span id="themeIcon">☼</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="discover">
+      <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR WINDOW TO THE WORLD</div>
+      <h1>Find your next<br><span>visual inspiration.</span></h1>
+      <p class="hero-copy">Explore extraordinary images, discover new perspectives, and collect a little inspiration along the way.</p>
+
+      <form class="search-form" id="searchForm">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Search for mountains, architecture, nature..." autocomplete="off" aria-label="Search images">
+        <button type="submit">Explore <span>↗</span></button>
+      </form>
+
+      <div class="trending">
+        <span>TRY:</span>
+        <button class="trend-chip" data-query="minimal architecture">Architecture</button>
+        <button class="trend-chip" data-query="ocean">Ocean</button>
+        <button class="trend-chip" data-query="wildlife">Wildlife</button>
+        <button class="trend-chip" data-query="abstract art">Abstract</button>
+      </div>
+    </section>
+
+    <section class="gallery-section">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow section-eyebrow">THE COLLECTION</div>
+          <h2 id="galleryTitle">Explore the world</h2>
+        </div>
+        <span class="result-count" id="resultCount">A world of inspiration</span>
+      </div>
+
+      <div class="category-row" id="categoryRow" aria-label="Image categories">
+        <button class="category active" data-query="nature">Nature</button>
+        <button class="category" data-query="architecture">Architecture</button>
+        <button class="category" data-query="travel">Travel</button>
+        <button class="category" data-query="animals">Animals</button>
+        <button class="category" data-query="technology">Technology</button>
+        <button class="category" data-query="art">Art</button>
+        <button class="category" data-query="space">Space</button>
+      </div>
+
+      <div class="status-message" id="statusMessage" role="status" aria-live="polite">
+        <span class="loader"></span>
+        <span>Finding something beautiful...</span>
+      </div>
+
+      <div class="gallery" id="gallery"></div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <div class="empty-icon">⌕</div>
+        <h3>No images found</h3>
+        <p>Try another search term and discover something new.</p>
+      </div>
+
+      <button class="load-more" id="loadMore" hidden>Load more images <span>↓</span></button>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-symbol">✳</div>
+      <div>
+        <div class="eyebrow">ABOUT LUMINALENS</div>
+        <h2>Inspiration is<br>closer than you think.</h2>
+        <p>LuminaLens is a simple space to explore visual ideas from across the Wikimedia Commons collection. Search, discover, and follow each image back to its source.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#"><span class="brand-mark">L</span><span>Lumina<span class="brand-light">Lens</span></span></a>
+    <span>Images provided by Wikimedia Commons · Made for curious minds.</span>
+    <a href="#discover">Back to top ↑</a>
+  </footer>
+</body>
+</html>
